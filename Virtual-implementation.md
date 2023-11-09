@@ -11,5 +11,6 @@ SUBSYSTEM 3
 ![image](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/146000757/99856fda-0b21-4d05-8374-3b5242f28b86)
 
 OVERALL CIRCUIT 
-![image](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/146000757/03bd29a0-c181-4e9d-96a7-431d61fa04a3)
+![image](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/146000757/2387af18-2f6b-43b6-b514-26b949b5ce23)
+
 
