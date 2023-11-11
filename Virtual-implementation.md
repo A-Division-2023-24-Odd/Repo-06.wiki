@@ -1,4 +1,4 @@
-CIRCUIT DIAGRAM
+CIRCUIT DIAGRAMS
 
 SUBSYSTEM 1
 ![image](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/146000757/7c34413b-4617-411a-af64-307531492e1f)
