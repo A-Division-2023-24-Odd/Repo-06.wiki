@@ -1,8 +1,12 @@
-![Angle adjustment assembly](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/0e4855db-4015-48a5-b49b-28792a88e452)
+                                                 ASSEMBLY ISO-1
 ![Assembly iso 1](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/f65fdd0c-2421-4292-9584-ea5dbeb06a3e)
+                                                 ASSEMBLY ISO-2
 ![Assembly iso 2](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/cfb2b7a8-28c9-4668-8a68-ef048b270181)
+                                                 ASSEMBLY ISO-3
 ![Assembly iso 3](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/dd61e5f7-57e9-49d8-8367-62a7bdc035cb)
+                                                 ASSEMBLY ISO-4
 ![Assembly iso 4](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/f9f7ff03-0f64-4023-8fb2-347d02ff03f2)
+![Angle adjustment assembly](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/0e4855db-4015-48a5-b49b-28792a88e452)
 ![Base](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/88742870-3224-46ac-8316-6b86d142132c)
 ![Assembly iso 3](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/90f24018-46f0-444b-8a0a-391061c8aebb)
 ![front view](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/0e5b9018-b1a4-449c-86b4-cbea8801fc0f)
