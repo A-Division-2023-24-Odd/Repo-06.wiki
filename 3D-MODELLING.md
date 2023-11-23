@@ -11,8 +11,6 @@
                                                  ASSEMBLY ISO-4
 ![Assembly iso 4](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/f9f7ff03-0f64-4023-8fb2-347d02ff03f2)
                                                    
-                                                 ANGLE ADJUSTMENT
-![Angle adjustment assembly](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/0e4855db-4015-48a5-b49b-28792a88e452)
                                                   PART-BASE
 
                                                      BASE
@@ -43,6 +41,9 @@
 
                                                  SUPPORT PLATE
 ![Support plate](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/27ea7805-04cd-41fc-a2d8-cd98b4e78a5a)
+
+                                                 ANGLE ADJUSTMENT
+![Angle adjustment assembly](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/0e4855db-4015-48a5-b49b-28792a88e452)
 
                                                 PART-ARROW STAND
 
