@@ -50,5 +50,19 @@
                                                      GEAR 3
 ![Gear 3](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/5985eefa-807d-44f6-b897-6ff85f08d7b0)
 
+                                                     GEAR-4
+![gear 4](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/ce77e525-273a-4c
+                                                 
+                                                   SIDE WALL
+![side wall](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/89cbf295-1f8f-432d-94ce-4705793dc999)
+34-8e46-a2c2cf09cd60)
+                                                    STAND-1
+![stand](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/0d632467-b301-4a59-ab1b-ab54cd1f5414)
+
+                                                    STAND-2
+![stand 2](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/52f9eb11-7148-4285-985e-6af7ba3312a0)
+
+
+
 
 
