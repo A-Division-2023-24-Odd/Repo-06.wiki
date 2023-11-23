@@ -49,9 +49,10 @@
 
                                                      GEAR 3
 ![Gear 3](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/5985eefa-807d-44f6-b897-6ff85f08d7b0)
-
-                                     
-                                                 
+ 
+                                                     GEAR-4
+![gear 4](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/9392cca0-5ad7-4744-980b-7654c2a79e43)
+                                                                                   
                                                    SIDE WALL
 ![side wall](https://github.com/A-Division-2023-24-Odd/Repo-06/assets/147414937/89cbf295-1f8f-432d-94ce-4705793dc999)
 34-8e46-a2c2cf09cd60)
